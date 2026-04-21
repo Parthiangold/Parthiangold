@@ -1,1 +1,0 @@
-This is the flask api for the talent matching system backend.
